@@ -1,0 +1,24 @@
+{
+  "credentials": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "employees": [
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "middleName": "Michael"
+    }
+  ],
+  "jobUpdates": {
+    "jobTitle": "Software Engineer",
+    "employmentStatus": "Full-Time Permanent"
+  },
+  "alternativeJobUpdates": [
+    {
+      "jobTitle": "QA Engineer",
+      "employmentStatus": "Full-Time Contract"
+    }
+  ]
+}
+

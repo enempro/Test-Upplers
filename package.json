@@ -1,0 +1,32 @@
+{
+  "name": "orangehrm-automation-framework",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for OrangeHRM Employee Lifecycle Management",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "test:employee-lifecycle": "npx playwright test employee-lifecycle.spec.ts",
+    "clean": "rm -rf test-results playwright-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "orangehrm",
+    "pom"
+  ],
+  "author": "Automation Engineer",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {}
+}
+

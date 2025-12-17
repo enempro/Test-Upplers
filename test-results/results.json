@@ -1,0 +1,894 @@
+{
+  "config": {
+    "configFile": "/Users/fleetx/Downloads/upplers/playwright.config.ts",
+    "rootDir": "/Users/fleetx/Downloads/upplers/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/fleetx/Downloads/upplers/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/fleetx/Downloads/upplers/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "employee-lifecycle.spec.ts",
+      "file": "employee-lifecycle.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Employee Lifecycle Management",
+          "file": "employee-lifecycle.spec.ts",
+          "line": 34,
+          "column": 15,
+          "specs": [
+            {
+              "title": "Step 1: Login with valid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8946,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "============================================================\n"
+                        },
+                        {
+                          "text": "Employee Lifecycle Management Test Suite\n"
+                        },
+                        {
+                          "text": "============================================================\n"
+                        },
+                        {
+                          "text": "Test Employee: Automation TestUser\n"
+                        },
+                        {
+                          "text": "Employee ID: EMP755319\n"
+                        },
+                        {
+                          "text": "============================================================\n"
+                        },
+                        {
+                          "text": "\n STEP 1: Login with valid credentials\n"
+                        },
+                        {
+                          "text": "----------------------------------------\n"
+                        },
+                        {
+                          "text": "Login page displayed successfully\n"
+                        },
+                        {
+                          "text": "Logging in with username: Admin\n"
+                        },
+                        {
+                          "text": "Entered credentials: Admin\n"
+                        },
+                        {
+                          "text": "URL changed to dashboard\n"
+                        },
+                        {
+                          "text": "Dashboard successfully displayed\n"
+                        },
+                        {
+                          "text": "Dashboard header visible\n"
+                        },
+                        {
+                          "text": "User dropdown visible - Login successful\n"
+                        },
+                        {
+                          "text": "Authentication state saved for subsequent tests\n"
+                        },
+                        {
+                          "text": "\n STEP 1 COMPLETED: Login successful\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-12-17T20:35:55.326Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-41a96-ogin-with-valid-credentials-chromium/test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-41a96-ogin-with-valid-credentials-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf785fdc290946847aee-c679fb62725012c725f0",
+              "file": "employee-lifecycle.spec.ts",
+              "line": 50,
+              "column": 7
+            }
+          ],
+          "suites": [
+            {
+              "title": "Subsequent Steps with Shared Auth",
+              "file": "employee-lifecycle.spec.ts",
+              "line": 98,
+              "column": 17,
+              "specs": [
+                {
+                  "title": "Step 2: Add a New Employee",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 14154,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "\n STEP 2: Add a New Employee\n"
+                            },
+                            {
+                              "text": "----------------------------------------\n"
+                            },
+                            {
+                              "text": "Using Employee ID: EMP755319\n"
+                            },
+                            {
+                              "text": "Dashboard successfully displayed\n"
+                            },
+                            {
+                              "text": "Using saved authentication state - Already logged in\n"
+                            },
+                            {
+                              "text": "Navigating to PIM module...\n"
+                            },
+                            {
+                              "text": "Navigated to PIM module\n"
+                            },
+                            {
+                              "text": "Navigating to Add Employee page...\n"
+                            },
+                            {
+                              "text": "Navigated to Add Employee page\n"
+                            },
+                            {
+                              "text": "Adding new employee: Automation TestUser\n"
+                            },
+                            {
+                              "text": "Uploading profile picture: src/data/assets/albertE.jpeg\n"
+                            },
+                            {
+                              "text": "Filled employee form:\n"
+                            },
+                            {
+                              "text": "  - First Name: Automation\n"
+                            },
+                            {
+                              "text": "  - Middle Name: E2E\n"
+                            },
+                            {
+                              "text": "  - Last Name: TestUser\n"
+                            },
+                            {
+                              "text": "  - Employee ID: EMP755319\n"
+                            },
+                            {
+                              "text": "  - Profile Picture: src/data/assets/albertE.jpeg\n"
+                            },
+                            {
+                              "text": "Employee added successfully\n"
+                            },
+                            {
+                              "text": "Success toast displayed\n"
+                            },
+                            {
+                              "text": "Redirected to employee details page\n"
+                            },
+                            {
+                              "text": "Employee details verified on personal details page\n"
+                            },
+                            {
+                              "text": "\n STEP 2 COMPLETED: Employee added successfully\n\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-17T20:36:04.669Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-a0d40-h-Step-2-Add-a-New-Employee-chromium/test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-a0d40-h-Step-2-Add-a-New-Employee-chromium/video.webm"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cf785fdc290946847aee-7a1549d909062963cf48",
+                  "file": "employee-lifecycle.spec.ts",
+                  "line": 102,
+                  "column": 7
+                },
+                {
+                  "title": "Step 3: Edit Employee Information",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 23331,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "\n STEP 3: Edit Employee Information\n"
+                            },
+                            {
+                              "text": "----------------------------------------\n"
+                            },
+                            {
+                              "text": "Editing Employee ID: EMP755319\n"
+                            },
+                            {
+                              "text": "Dashboard successfully displayed\n"
+                            },
+                            {
+                              "text": "Using saved authentication state - Already logged in\n"
+                            },
+                            {
+                              "text": "Navigating to PIM module...\n"
+                            },
+                            {
+                              "text": "Navigated to PIM module\n"
+                            },
+                            {
+                              "text": "Searching for employee with ID: EMP755319\n"
+                            },
+                            {
+                              "text": "Navigating to Employee List...\n"
+                            },
+                            {
+                              "text": "Searched for employee: EMP755319\n"
+                            },
+                            {
+                              "text": "Employee found in search results\n"
+                            },
+                            {
+                              "text": "Clicking edit for employee: EMP755319\n"
+                            },
+                            {
+                              "text": "Clicked edit button\n"
+                            },
+                            {
+                              "text": "Navigating to Job tab...\n"
+                            },
+                            {
+                              "text": "Navigated to Job tab\n"
+                            },
+                            {
+                              "text": "Updating job title to: Software Engineer\n"
+                            },
+                            {
+                              "text": "Updated Job Title to: Software Engineer\n"
+                            },
+                            {
+                              "text": "Updating employment status to: Full-Time Permanent\n"
+                            },
+                            {
+                              "text": "Updated Employment Status to: Full-Time Permanent\n"
+                            },
+                            {
+                              "text": "Saving job information...\n"
+                            },
+                            {
+                              "text": "Saved job information\n"
+                            },
+                            {
+                              "text": "Job information updated successfully\n"
+                            },
+                            {
+                              "text": "Success toast displayed\n"
+                            },
+                            {
+                              "text": "Verified Job Title: Software Engineer\n"
+                            },
+                            {
+                              "text": "Verified Employment Status: Full-Time Permanent\n"
+                            },
+                            {
+                              "text": "\n STEP 3 COMPLETED: Employee information updated successfully\n\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-17T20:36:18.828Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-47c45-3-Edit-Employee-Information-chromium/test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-47c45-3-Edit-Employee-Information-chromium/video.webm"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cf785fdc290946847aee-b540c587b4289f611175",
+                  "file": "employee-lifecycle.spec.ts",
+                  "line": 149,
+                  "column": 7
+                },
+                {
+                  "title": "Step 4: Validate Employee via API",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6318,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "\n STEP 4: Validate Employee via API\n"
+                            },
+                            {
+                              "text": "----------------------------------------\n"
+                            },
+                            {
+                              "text": "Dashboard successfully displayed\n"
+                            },
+                            {
+                              "text": "Using saved authentication state - Already logged in\n"
+                            },
+                            {
+                              "text": "Retrieved authentication cookies\n"
+                            },
+                            {
+                              "text": "\n--- OrangeHRM API Validation ---\n"
+                            },
+                            {
+                              "text": "API: Searching for employee with ID: EMP755319\n"
+                            },
+                            {
+                              "text": "API Response: Found 1 employees\n"
+                            },
+                            {
+                              "text": "API Verification: Employee EMP755319 exists = true\n"
+                            },
+                            {
+                              "text": "API confirms employee EMP755319 exists\n"
+                            },
+                            {
+                              "text": "Cross-checking UI data against API...\n"
+                            },
+                            {
+                              "text": "API: Searching for employee with ID: EMP755319\n"
+                            },
+                            {
+                              "text": "API Response: Found 1 employees\n"
+                            },
+                            {
+                              "text": "Cross-check result: UI and API data match successfully\n"
+                            },
+                            {
+                              "text": "  API Data:\n"
+                            },
+                            {
+                              "text": "    - First Name: Automation\n"
+                            },
+                            {
+                              "text": "    - Last Name: TestUser\n"
+                            },
+                            {
+                              "text": "    - Employee ID: EMP755319\n"
+                            },
+                            {
+                              "text": "\n--- Reqres API Validation ---\n"
+                            },
+                            {
+                              "text": "Creating user via Reqres API...\n"
+                            },
+                            {
+                              "text": "Reqres API call skipped or failed: Reqres API returned status 403\n"
+                            },
+                            {
+                              "text": "Validating with Reqres API (demonstration)...\n"
+                            },
+                            {
+                              "text": "\n STEP 4 COMPLETED: API validation completed\n\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-17T20:36:42.164Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-696cf-4-Validate-Employee-via-API-chromium/test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-696cf-4-Validate-Employee-via-API-chromium/video.webm"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cf785fdc290946847aee-a16b24263f1612d6cca3",
+                  "file": "employee-lifecycle.spec.ts",
+                  "line": 216,
+                  "column": 7
+                },
+                {
+                  "title": "Step 5: Delete the Employee",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 44988,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "\n STEP 5: Delete the Employee\n"
+                            },
+                            {
+                              "text": "----------------------------------------\n"
+                            },
+                            {
+                              "text": "Deleting Employee ID: EMP755319\n"
+                            },
+                            {
+                              "text": "Dashboard successfully displayed\n"
+                            },
+                            {
+                              "text": "Using saved authentication state - Already logged in\n"
+                            },
+                            {
+                              "text": "Navigating to PIM module...\n"
+                            },
+                            {
+                              "text": "Navigated to PIM module\n"
+                            },
+                            {
+                              "text": "Deleting employee with ID: EMP755319\n"
+                            },
+                            {
+                              "text": "Searching for employee with ID: EMP755319\n"
+                            },
+                            {
+                              "text": "Navigating to Employee List...\n"
+                            },
+                            {
+                              "text": "Found 1 rows in table\n"
+                            },
+                            {
+                              "text": "Found employee at row index: 0\n"
+                            },
+                            {
+                              "text": "Confirming deletion...\n"
+                            },
+                            {
+                              "text": "Clicked delete confirmation button\n"
+                            },
+                            {
+                              "text": "Initiated deletion for employee: EMP755319\n"
+                            },
+                            {
+                              "text": "Employee deleted successfully - dialog closed\n"
+                            },
+                            {
+                              "text": "Success toast displayed - Employee deleted\n"
+                            },
+                            {
+                              "text": "Searching for employee with ID: EMP755319\n"
+                            },
+                            {
+                              "text": "Navigating to Employee List...\n"
+                            },
+                            {
+                              "text": "Verified: Employee EMP755319 not found in results\n"
+                            },
+                            {
+                              "text": "UI Verification: Employee not found in search results\n"
+                            },
+                            {
+                              "text": "API: Searching for employee with ID: EMP755319\n"
+                            },
+                            {
+                              "text": "API Response: Found 0 employees\n"
+                            },
+                            {
+                              "text": "API Verification: Employee EMP755319 deleted = true\n"
+                            },
+                            {
+                              "text": "API Verification: Employee deleted = true\n"
+                            },
+                            {
+                              "text": "\n STEP 5 COMPLETED: Employee deleted successfully\n\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-17T20:36:48.488Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-36560--Step-5-Delete-the-Employee-chromium/test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-36560--Step-5-Delete-the-Employee-chromium/video.webm"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cf785fdc290946847aee-c62646ec273bdf48928d",
+                  "file": "employee-lifecycle.spec.ts",
+                  "line": 308,
+                  "column": 7
+                },
+                {
+                  "title": "Step 6: Logout and Verify Session",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 10155,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "\n STEP 6: Logout and Verify Session\n"
+                            },
+                            {
+                              "text": "----------------------------------------\n"
+                            },
+                            {
+                              "text": "Dashboard successfully displayed\n"
+                            },
+                            {
+                              "text": "Using saved authentication state - Already logged in\n"
+                            },
+                            {
+                              "text": "Performing logout...\n"
+                            },
+                            {
+                              "text": "Clicked logout\n"
+                            },
+                            {
+                              "text": "Logout successful - redirected to login page\n"
+                            },
+                            {
+                              "text": "Redirected to login page\n"
+                            },
+                            {
+                              "text": "Session successfully invalidated\n"
+                            },
+                            {
+                              "text": "Session invalidated - cannot access dashboard without login\n"
+                            },
+                            {
+                              "text": "Login page displayed\n"
+                            },
+                            {
+                              "text": "\n STEP 6 COMPLETED: Logout successful and session invalidated\n\n"
+                            },
+                            {
+                              "text": "============================================================\n"
+                            },
+                            {
+                              "text": " ALL STEPS COMPLETED SUCCESSFULLY!\n"
+                            },
+                            {
+                              "text": "============================================================\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-17T20:37:33.482Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-fd835-6-Logout-and-Verify-Session-chromium/test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Employe-fd835-6-Logout-and-Verify-Session-chromium/video.webm"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cf785fdc290946847aee-cf990f433eda5374b6a7",
+                  "file": "employee-lifecycle.spec.ts",
+                  "line": 363,
+                  "column": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Data-Driven Employee Tests",
+          "file": "employee-lifecycle.spec.ts",
+          "line": 404,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should add and delete employee from JSON data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 54375,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n Data-Driven Test: Add and Delete Employee\n"
+                        },
+                        {
+                          "text": "----------------------------------------\n"
+                        },
+                        {
+                          "text": "Logging in with username: Admin\n"
+                        },
+                        {
+                          "text": "Dashboard successfully displayed\n"
+                        },
+                        {
+                          "text": "Logged in successfully\n"
+                        },
+                        {
+                          "text": "Navigating to PIM module...\n"
+                        },
+                        {
+                          "text": "Navigated to PIM module\n"
+                        },
+                        {
+                          "text": "Navigating to Add Employee page...\n"
+                        },
+                        {
+                          "text": "Adding new employee: John Doe\n"
+                        },
+                        {
+                          "text": "Employee added successfully\n"
+                        },
+                        {
+                          "text": "Added employee: John Doe (ID: EMP872261)\n"
+                        },
+                        {
+                          "text": "Navigating to PIM module...\n"
+                        },
+                        {
+                          "text": "Searching for employee with ID: EMP872261\n"
+                        },
+                        {
+                          "text": "Navigating to Employee List...\n"
+                        },
+                        {
+                          "text": "Deleting employee with ID: EMP872261\n"
+                        },
+                        {
+                          "text": "Searching for employee with ID: EMP872261\n"
+                        },
+                        {
+                          "text": "Navigating to Employee List...\n"
+                        },
+                        {
+                          "text": "Found 1 rows in table\n"
+                        },
+                        {
+                          "text": "Found employee at row index: 0\n"
+                        },
+                        {
+                          "text": "Confirming deletion...\n"
+                        },
+                        {
+                          "text": "Clicked delete confirmation button\n"
+                        },
+                        {
+                          "text": "Employee deleted successfully - dialog closed\n"
+                        },
+                        {
+                          "text": "Cleaned up employee: EMP872261\n"
+                        },
+                        {
+                          "text": "\n Data-Driven Test Completed\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-12-17T20:37:43.643Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Data-Dr-6e07d-ete-employee-from-JSON-data-chromium/test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/fleetx/Downloads/upplers/test-results/employee-lifecycle-Data-Dr-6e07d-ete-employee-from-JSON-data-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf785fdc290946847aee-e418fbc75dd38eef69ef",
+              "file": "employee-lifecycle.spec.ts",
+              "line": 408,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-12-17T20:35:55.038Z",
+    "duration": 163028.733,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
